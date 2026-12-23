@@ -109,7 +109,7 @@ jupyter notebook
 
 ## 👨‍💻 Author
 
-**Rohit Kumar Singh**
+**Harshwardhan**
 
 LinkedIn: *(Add your LinkedIn URL)*
 
